@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Nur Azkia</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="grid-bg"></div>
+  <div class="blur blur1"></div>
+  <div class="blur blur2"></div>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#memories">Memories</a></li>
+      <li><a href="#message">Message</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="home">
+    <h1 class="interactive-text">
+      Happy Birthday <span>Sayangku</span>
+    </h1>
+
+    <p class="fade-text">
+      A special day for the most beautiful person in my life 
+    </p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+
+    <div class="about-card">
+      <img src="assets/photo/photo1.png" alt="Photo 1">
+
+      <div class="letter">
+        <h2>For You 💌</h2>
+
+        <p>
+          Happy birthday to the most precious person in my life.
+          Terima kasih sudah menjadi bagian dari hidupku, memberikan kebahagiaan, dan selalu mendukungku.
+          Semoga hari ini penuh dengan cinta, tawa, dan kenangan indah. 
+          Aku mencintaimu lebih dari kata-kata bisa ungkapkan. Dan semoga kita bisa terus bersama, melewati setiap momen indah dan tantangan bersama-sama.
+          Aku yakin bahwa kamu adalah wanita yang sangat hebat dan luar biasa. Dan kamu pasti bisa menggapai semua impianmu dan juga impian kita.
+          Selamat ulang tahun, sayangku!
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Memories -->
+  <section id="memories">
+
+  <h2 class="title">Our Memories ✨</h2>
+
+  <div class="gallery3d">
+
+    <div class="card3d">
+      <img src="assets/photo/m1.png" alt="Our First Photo">
+      <div class="overlay">
+        <h3>Our First Photo</h3>
+      </div>
+    </div>
+
+    <div class="card3d">
+      <img src="assets/photo/m2.png" alt="Sweet Moments">
+      <div class="overlay">
+        <h3>Sweet Moments</h3>
+      </div>
+    </div>
+
+    <div class="card3d">
+      <img src="assets/photo/m3.png" alt="Beautiful Memories">
+      <div class="overlay">
+        <h3>Beautiful Memories</h3>
+      </div>
+    </div>
+
+  
+<div class="card3d">
+      <img src="assets/photo/m4.png" alt="Random Picture">
+      <div class="overlay">
+        <h3>Random Picture</h3>
+      </div>
+    </div>
+
+<div class="card3d">
+      <img src="assets/photo/m5.png" alt="Our Moment">
+      <div class="overlay">
+        <h3>Our Moment</h3>
+      </div>
+    </div>
+
+
+  </div>
+
+</section>
+  
+
+  <!-- Running Text -->
+  <div class="marquee">
+    <div class="track">
+      ABOUT US • FOREVER • HAPPY • TOGETHER • NUR AZKIA • LOVE •
+      ABOUT US • FOREVER • HAPPY • TOGETHER • NUR AZKIA • LOVE •
+    </div>
+  </div>
+
+  <section id="message">
+
+  <h2>Leave Your Message 💬</h2>
+
+  <form class="message-form" id="messageForm">
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Your name"
+      required
+    >
+
+    <textarea
+      id="messageInput"
+      placeholder="Write your wishes..."
+      required
+    ></textarea>
+
+    <button type="submit">
+      Send Message
+    </button>
+
+  </form>
+
+  <!-- MESSAGE LIST -->
+
+  <div
+    class="messages-container"
+    id="messagesContainer">
+  </div>
+
+</section>
+
+
+<!-- Music Player -->  
+
+  <div class="music-player">
+
+  <button id="musicToggle">
+    ♫
+  </button>
+
+  <div class="music-info">
+    <span>Playing For Nur Azkia</span>
+  </div>
+
+</div>
+
+<!-- AUDIO -->
+
+<audio id="bgMusic" loop>
+  <source src="music/birthday.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
